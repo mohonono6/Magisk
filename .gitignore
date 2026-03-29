@@ -1,19 +1,39 @@
 ```
-# Python
+# Dependencies
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Dependencies
+*.egg-info/
+.eggs/
 venv/
 .venv/
 .env
 .env.local
-*.env.*
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg
+*.whl
+*.so
+*.dylib
+*.dll
+
+# Testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.hypothesis/
 
 # Logs
 *.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Editors
 .vscode/
@@ -21,9 +41,4 @@ venv/
 *.swp
 *.swo
 *.tmp
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
 ```
