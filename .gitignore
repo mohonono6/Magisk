@@ -1,14 +1,44 @@
-out
-*.zip
-*.jks
-*.apk
+```
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg
+*.whl
+*.so
+*.dylib
+*.dll
+
+# Testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# Logs
 *.log
-/config.prop
-/notes.md
 
-# Built binaries
-native/out
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Android Studio
-*.iml
-.idea
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+```
