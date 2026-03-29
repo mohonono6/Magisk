@@ -1,14 +1,29 @@
-out
-*.zip
-*.jks
-*.apk
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
-/config.prop
-/notes.md
 
-# Built binaries
-native/out
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-# Android Studio
-*.iml
-.idea
+# Build artifacts
+dist/
+build/
+*.egg-info/
+```
